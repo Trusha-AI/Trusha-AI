@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Trusha Khachariya — AI Engineer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=260&color=C7D2FE&text=Trusha%20Khachariya&fontColor=1E1B4B&fontSize=56&fontAlignY=40&desc=AI%20Engineer%20who%20builds%20smart%20assistants&descSize=22&descAlignY=65" alt="Trusha Khachariya — AI Engineer" width="100%"/>
 
 <br/>
 
